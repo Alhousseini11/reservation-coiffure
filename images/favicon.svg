@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#141210"/>
+  <!-- Petite fleur de henné : à remplacer par votre logo si vous en avez un -->
+  <g fill="none" stroke="#c8a27a" stroke-width="3.2" stroke-linecap="round">
+    <circle cx="32" cy="32" r="5"/>
+    <path d="M32 27c-4-6-4-12 0-16 4 4 4 10 0 16zM32 37c-4 6-4 12 0 16 4-4 4-10 0-16zM27 32c-6-4-12-4-16 0 4 4 10 4 16 0zM37 32c6-4 12-4 16 0-4 4-10 4-16 0z"/>
+  </g>
+</svg>

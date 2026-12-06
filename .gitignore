@@ -1,0 +1,7 @@
+# Photos d'origine (lourdes) : seules les versions optimisées de images/ sont utiles
+photos-originales/
+
+# Fichiers locaux Vercel et système
+.vercel/
+node_modules/
+.DS_Store
