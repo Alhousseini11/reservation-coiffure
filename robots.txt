@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reservation-coiffure-iota.vercel.app/sitemap.xml
